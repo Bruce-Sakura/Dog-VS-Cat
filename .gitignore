@@ -1,0 +1,7 @@
+.idea/
+.ipynb_checkpoints/
+
+dogs-vs-cats/train/
+dogs-vs-cats/test1/
+
+*.keras
